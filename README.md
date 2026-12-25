@@ -127,7 +127,7 @@ python .\video_downloader.py
 
 ## Сборка
 
-Сборка выполняется внешним сборщиком [Build_Maker](https://github.com/Zapzatron/Build_Maker), который не входит в этот репозиторий. Готовый установщик `Video_Downloader` публикуется в **GitHub Releases**.
+Сборка выполняется внешним сборщиком [Build_Maker](https://github.com/Zapzatron/Build_Maker), который не входит в этот репозиторий. Готовый установщик `Video_Downloader` публикуется в [GitHub Releases](https://github.com/Zapzatron/Video_Downloader/releases/latest).
 
 ## Лицензия
 
