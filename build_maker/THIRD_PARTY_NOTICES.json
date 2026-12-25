@@ -1,0 +1,114 @@
+{
+    "schema_version": 1,
+    "components": {
+        "yt-dlp": {
+            "kind": "executable",
+            "title": "yt-dlp",
+            "version": "2026.12.12",
+            "description": "загрузка видео и аудио",
+            "license": "Unlicense",
+            "source_code_url": "https://github.com/yt-dlp/yt-dlp/tree/2026.12.12",
+            "sources": [
+                {
+                    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
+                    "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+                    "archive": "exe"
+                }
+            ],
+            "executables": {
+                "yt-dlp.exe": [
+                    "--version"
+                ]
+            },
+            "extra_files": {
+                "LICENSE": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.12.12/LICENSE",
+                "THIRD_PARTY_LICENSES.txt": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.12.12/THIRD_PARTY_LICENSES.txt",
+                "Maintainers.md": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.12.12/Maintainers.md"
+            },
+            "app_dir": "third-party/apps/yt-dlp",
+            "license_dir": "third-party/licenses/yt-dlp"
+        },
+        "ffmpeg": {
+            "kind": "executable",
+            "title": "FFmpeg",
+            "version": "9.1",
+            "description": "обработка и объединение аудио/видео",
+            "license": "GPL-3.0-only",
+            "source_code_url": "https://github.com/FFmpeg/FFmpeg/tree/n9.1",
+            "sources": [
+                {
+                    "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.zip",
+                    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+                    "archive": "zip"
+                },
+                {
+                    "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+                    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+                    "archive": "zip"
+                }
+            ],
+            "executables": {
+                "ffmpeg.exe": [
+                    "-version"
+                ],
+                "ffprobe.exe": [
+                    "-version"
+                ]
+            },
+            "extra_files": {
+                "LICENSE": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n9.1/COPYING.GPLv3"
+            },
+            "notes": [
+                "Параметры сборки FFmpeg (`ffmpeg -version`):\n\n  ```text\n  --enable-gpl\n  --enable-version3\n  --enable-static\n  --disable-w32threads\n  --disable-autodetect\n  --enable-cairo\n  --enable-fontconfig\n  --enable-iconv\n  --enable-gnutls\n  --enable-libxml2\n  --enable-gmp\n  --enable-bzlib\n  --enable-lzma\n  --enable-zlib\n  --enable-libcurl\n  --enable-libsrt\n  --enable-libssh\n  --enable-libzmq\n  --enable-avisynth\n  --enable-sdl2\n  --enable-vapoursynth\n  --enable-libwebp\n  --enable-libx264\n  --enable-libx265\n  --enable-libxvid\n  --enable-libaom\n  --enable-libopenjpeg\n  --enable-libvpx\n  --enable-mediafoundation\n  --enable-libass\n  --enable-libfreetype\n  --enable-libfribidi\n  --enable-libharfbuzz\n  --enable-libvidstab\n  --enable-libvmaf\n  --enable-libzimg\n  --enable-amf\n  --enable-cuda-llvm\n  --enable-cuvid\n  --enable-dxva2\n  --enable-d3d11va\n  --enable-d3d12va\n  --enable-ffnvcodec\n  --enable-libvpl\n  --enable-nvdec\n  --enable-nvenc\n  --enable-vaapi\n  --enable-openal\n  --enable-libgme\n  --enable-libopenmpt\n  --enable-libopencore-amrwb\n  --enable-libmp3lame\n  --enable-libtheora\n  --enable-libvo-amrwbenc\n  --enable-libgsm\n  --enable-libopencore-amrnb\n  --enable-libopus\n  --enable-libspeex\n  --enable-libvorbis\n  --enable-librubberband\n  ```"
+            ],
+            "app_dir": "third-party/apps/ffmpeg",
+            "license_dir": "third-party/licenses/ffmpeg"
+        },
+        "aria2": {
+            "kind": "executable",
+            "title": "aria2",
+            "version": "1.37.0",
+            "description": "параллельный загрузчик для ускорения загрузки",
+            "license": "GPL-2.0-or-later",
+            "source_code_url": "https://github.com/aria2/aria2/tree/release-1.37.0",
+            "sources": [
+                {
+                    "url": "https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0-win-64bit-build1.zip",
+                    "sha256": "67d015301eef0b612191212d564c5bb0a14b5b9c4796b76454276a4d28d9b288",
+                    "archive": "zip"
+                },
+                {
+                    "url": "https://sourceforge.net/projects/aria2.mirror/files/release-1.37.0/aria2-1.37.0-win-64bit-build1.zip/download",
+                    "sha256": "67d015301eef0b612191212d564c5bb0a14b5b9c4796b76454276a4d28d9b288",
+                    "archive": "zip"
+                }
+            ],
+            "executables": {
+                "aria2c.exe": [
+                    "--version"
+                ]
+            },
+            "extra_files": {
+                "COPYING": "https://raw.githubusercontent.com/aria2/aria2/release-1.37.0/COPYING",
+                "AUTHORS": "https://raw.githubusercontent.com/aria2/aria2/release-1.37.0/AUTHORS",
+                "LICENSE.OpenSSL": "https://raw.githubusercontent.com/aria2/aria2/release-1.37.0/LICENSE.OpenSSL"
+            },
+            "app_dir": "third-party/apps/aria2",
+            "license_dir": "third-party/licenses/aria2"
+        },
+        "truststore": {
+            "kind": "python_package",
+            "title": "truststore",
+            "version": "0.10.5",
+            "description": "проверка TLS-сертификатов через хранилища доверенных сертификатов ОС",
+            "license": "MIT",
+            "distribution": "truststore",
+            "import_name": "truststore",
+            "source_code_url": "https://github.com/sethmlarson/truststore/tree/v0.10.5",
+            "extra_files": {
+                "LICENSE": "https://raw.githubusercontent.com/sethmlarson/truststore/v0.10.5/LICENSE"
+            },
+            "license_dir": "third-party/licenses/truststore"
+        }
+    }
+}

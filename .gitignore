@@ -1,0 +1,17 @@
+.idea
+
+cookies/
+
+local
+logs
+user_agent.txt
+downloaded.txt
+
+downloads/
+
+third-party
+
+update_settings.json
+
+__pycache__/
+*.pyc
