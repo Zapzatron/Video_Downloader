@@ -4,6 +4,8 @@
 
 > **ВНИМАНИЕ:** Проект создан и может использоваться для архивирования личных видео с различных сайтов. Не рекомендуется использовать его для скачивания чужих видео — это может нарушать авторские права и другие законы.
 
+[![Release](https://img.shields.io/github/v/release/Zapzatron/Video_Downloader?style=for-the-badge&color=FACC15)](https://github.com/Zapzatron/Video_Downloader/releases/latest)
+
 ## Возможности
 
 - **VK Видео** — отдельные видео и плейлисты, в том числе ссылки с фильтром сезона. Если получить список автоматически не удалось, можно вставить ссылки на эпизоды вручную.
@@ -125,7 +127,7 @@ python .\video_downloader.py
 
 ## Сборка
 
-Приложение компилируется с помощью **Nuitka** в режиме `onefile`, установщик создаётся с помощью **Inno Setup**. Сборка выполняется внешним сборщиком [Build_Maker](https://github.com/Zapzatron/Build_Maker), который не входит в этот репозиторий. Готовый установщик `Video_Downloader` публикуется в **GitHub Releases**.
+Сборка выполняется внешним сборщиком [Build_Maker](https://github.com/Zapzatron/Build_Maker), который не входит в этот репозиторий. Готовый установщик `Video_Downloader` публикуется в **GitHub Releases**.
 
 ## Лицензия
 
